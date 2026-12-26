@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel | Image Metadata Cleaner</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+            <div class="logo">PIXEL<span>.</span></div>
+            <p>IMAGE PRIVACY TOOL / 001</p>
+        </header>
+
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="eyebrow">DIGITAL PRIVACY / IMAGE FORENSICS</div>
+
+            <h1>
+                Your images.<br>
+                Your <span>privacy.</span>
+            </h1>
+
+            <p>
+                Images can carry more information than you think.
+                Remove hidden metadata before sharing your pictures.
+            </p>
+
+        </section>
+
+
+        <!-- UPLOAD SECTION -->
+        <section class="upload-box" id="uploadBox">
+
+            <div class="upload-icon">＋</div>
+
+            <h2>Select an image to get started</h2>
+
+            <p>OR SELECT A FILE FROM YOUR DEVICE</p>
+
+            <input
+                type="file"
+                id="imageInput"
+                accept="image/jpeg, image/png, image/webp"
+                hidden
+            >
+
+            <button class="primary-btn" id="chooseBtn">
+                Choose Image
+            </button>
+
+        </section>
+
+
+        <!-- PREVIEW SECTION -->
+        <section class="preview-section">
+
+            <!-- IMAGE PREVIEW -->
+            <div class="panel">
+
+                <h3>01 / Image Preview</h3>
+
+                <img
+                    src=""
+                    alt="Uploaded image preview"
+                    class="image-preview"
+                    id="imagePreview"
+                >
+
+            </div>
+
+
+            <!-- METADATA INFORMATION -->
+            <div class="panel">
+
+                <h3>02 / Image Information</h3>
+
+                <ul class="metadata-list">
+
+                    <li>
+                        <span>File Name</span>
+                        <span id="fileName">---</span>
+                    </li>
+
+                    <li>
+                        <span>File Type</span>
+                        <span id="fileType">---</span>
+                    </li>
+
+                    <li>
+                        <span>File Size</span>
+                        <span id="fileSize">---</span>
+                    </li>
+
+                    <li>
+                        <span>Dimensions</span>
+                        <span id="dimensions">---</span>
+                    </li>
+
+                </ul>
+
+                <div class="status" id="status">
+                    Waiting for image upload...
+                </div>
+
+                <button class="primary-btn" id="stripBtn">
+                    Strip Metadata
+                </button>
+
+                <button class="secondary-btn" id="downloadBtn">
+                    Download Clean Image
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            PIXEL / BUILT FOR DIGITAL PRIVACY
+        </footer>
+
+    </div>
+
+</body>
+</html>
